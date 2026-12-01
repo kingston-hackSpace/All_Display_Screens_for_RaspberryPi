@@ -1,12 +1,5 @@
 # GPIO - 3.5'' LCD TFT Display
 
-----
-### Official Elegoo Manual
-
-For further details, download manual [here](https://github.com/kingston-hackSpace/Display__RaspberryPi/blob/main/35_tft.pdf)
-
-----
-# 3.5'' LCD TFT Display
 
 <img src="LCD_Elegoo_1.jpg" width ="400">
 
@@ -59,7 +52,10 @@ NOTE: The *LCD35-show* script works by reconfiguring the Pi's framebuffer/displa
 
 
 
+----
+### Official Elegoo Manual
 
+For further details, download manual [here](https://github.com/kingston-hackSpace/Display__RaspberryPi/blob/main/35_tft.pdf)
 
 
 
