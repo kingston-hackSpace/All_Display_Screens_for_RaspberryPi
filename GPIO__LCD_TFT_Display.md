@@ -8,7 +8,7 @@ For further details, download manual [here](https://github.com/kingston-hackSpac
 ----
 # 3.5'' LCD TFT Display
 
-See reference image [here](https://github.com/kingston-hackSpace/Display__RaspberryPi/blob/main/LCD_Elegoo_1.jpg)
+<img src="LCD_Elegoo_1.jpg" width ="400">
 
 The 3.5'' LCD TFT Display module was designed for use with Raspberry Pi boards. It offers a 480 × 320 pixel colour display with an integrated resistive touch panel, making it suitable for small graphical interfaces and DIY projects. The screen connects via the Pi’s GPIO pins using an SPI interface, so it doesn’t use HDMI and leaves most GPIO free for other hardware. It typically includes a simple touch stylus and requires a compatible driver to appear as the console display on the Pi.
 
