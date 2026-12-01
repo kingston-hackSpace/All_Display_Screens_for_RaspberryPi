@@ -19,7 +19,7 @@ The 3.5'' LCD TFT Display module was designed for use with Raspberry Pi boards. 
 ----
 ### Wiring
 
-Wiring reference image [here](https://github.com/kingston-hackSpace/Display__RaspberryPi/blob/main/LCD_Elegoo_3.png)
+<img src="LCD_Elegoo_3.png" width ="400"> 
 
 ----
 ### Driver Installation Instructions:
