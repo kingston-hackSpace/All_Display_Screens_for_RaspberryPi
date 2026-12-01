@@ -21,6 +21,8 @@ Small displays that use OLED technology, offering very high contrast and sharp t
 ----
 ## GPIO - LCD TFT Display
 
+<img src="LCD_Elegoo_1.jpg" width="200">
+
 Compact colour displays that connect via the RPi GPIO pins (often using SPI) and often include touch input. Using GPIO means some pins are occupied, which may limit adding extra sensors or devices.
 
 **Can run:** Basic graphics, simple GUI, small animations.
