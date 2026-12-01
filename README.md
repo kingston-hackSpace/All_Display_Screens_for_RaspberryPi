@@ -41,17 +41,6 @@ Displays specifically designed for Raspberry Pi that use the DSI (Display Serial
 **Cannot realistically run:** Full-motion video smoothly.
 
 ----
-## RGB Matrix Display
-
-Large panels made up of individually addressable RGB LEDs, capable of displaying text, animations, and graphics.
-
-**Can run:** Text, animations, scrolling graphics, simple games.
-
-**Cannot realistically run:** Standard videos or complex graphics.
-
-Read more [here](https://github.com/kingston-hackSpace/rgb_led_displays?tab=readme-ov-file)
-
-----
 ## E-paper Display
 
 Small sisplays that mimic paper, using e-ink technology. Colour limited. 
